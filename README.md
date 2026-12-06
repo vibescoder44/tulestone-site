@@ -1,2 +1,3 @@
-# tulestone-site
-Landing page for tulestone.com
+# tulestone.com
+
+Landing page for Tulestone, hosted on GitHub Pages.
